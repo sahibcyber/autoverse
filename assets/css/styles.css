@@ -191,7 +191,7 @@ video {
   .nav__menu{
 
     position: fixed;
-    top: 0;
+    top: -120%;
     left: 0;
     background-color: var(--body-color);
     width: 100%;
@@ -231,6 +231,20 @@ video {
   left: 0;
   bottom: -.5rem;
   transition: width .4s;
+
+}
+
+.nav__link :hover::after{
+
+  width: 60%;
+
+}
+
+.nav__close{
+
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
 
 }
 /* Show menu */
