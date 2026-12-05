@@ -1,28 +1,21 @@
 /*=============== SHOW MENU ===============*/
 
 const navMenu = document.getElementById('nav-menu'),
-        navToggle = document.getElementById('nav-toggle'),
-        navclose = document.getElementById('nav-close')
+      navToggle = document.getElementById('nav-toggle'),
+      navClose = document.getElementById('nav-close')
 
-
-/* MENU SHOW */
-
+/* Show menu */
 if(navToggle){
-
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.add('show-menu')
-    })
-
+   navToggle.addEventListener('click', () =>{
+      navMenu.classList.add('show-menu')
+   })
 }
 
-/* MENU HIDDEN */
-
+/* Hide menu */
 if(navClose){
-
-    navClose.addEventListener('click', () => {
-        navMenu.classList.remove('show-menu')
-    })
-
+   navClose.addEventListener('click', () =>{
+      navMenu.classList.remove('show-menu')
+   })
 }
 
 /*=============== REMOVE MENU MOBILE ===============*/
