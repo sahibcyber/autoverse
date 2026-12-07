@@ -295,6 +295,33 @@ show-menu{
               hsl(25, 70%, 55%) 100%);
 }
 
+.home__data{
+
+  position: absolute;
+  top: 17rem;
+  justify-self: center;
+  text-align: center;
+
+}
+
+.home__subtitle{
+
+  font-size: var(--small-font-size);
+  font-weight: var(--font-semi-bold);
+  letter-spacing: 1px;
+  margin-bottom: .25rem;
+
+}
+
+.home__title{
+
+  font-size: var(--big-font-size);
+  font-weight: var(--font-extra-bold);
+  letter-spacing: 2px;
+  color: var(--white-color);
+
+}
+
 /* Swiper class */
 
 
