@@ -196,7 +196,7 @@ video {
     background-color: var(--body-color);
     width: 100%;
     padding-block: 4rem;
-    box-shadow:  0 4px 16px hsla(0, 0%, 0%, 1);
+    box-shadow:  0 4px 16px hsla(0, 0%, 0%, .1);
     transition: top .4s;
 
   }
@@ -322,6 +322,46 @@ show-menu{
 
 }
 
+.home__button{
+
+  position: absolute;
+  bottom: 5rem;
+  justify-self: center;
+  color: var(--white-color);
+  width: 94px;
+  height: 94px;
+  border: 2px solid var(--white--color);
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 1rem;
+  z-index: 5
+}
+
+.home__button span{
+
+  font-weight: var(--font-semi-bold);
+
+}
+
+.home__ button i{
+
+  font-size: 1.5rem;
+
+}
+
+.home__swiper{
+
+  position: relative;
+
+}
+
+.home__img{
+
+  width: 300px;
+  margin-inline: auto;
+}
 /* Swiper class */
 
 
